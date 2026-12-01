@@ -93,4 +93,4 @@ Existing alternatives already solve parts of this problem. [NewsBlur offers stor
 
 ## License
 
-MIT License. Copyright (c) 2026 shamilhabeebnelli. See [LICENSE](LICENSE). The license covers this original code and documentation. It does not grant trademark rights or override licenses on separately installed dependencies or imported third-party content.
+Fork-and-Use License (permission required to modify). Copyright (c) 2026 shamilhabeebnelli. See [LICENSE](LICENSE). The license covers this original code and documentation. It does not grant trademark rights or override licenses on separately installed dependencies or imported third-party content.
