@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" width="128" alt="storyfold logo"></p>
+
 # StoryFold
 
 **Read the story once. Keep every source.**
